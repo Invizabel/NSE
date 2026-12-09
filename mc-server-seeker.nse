@@ -110,7 +110,7 @@ action = function(host, port)
                     log4shell = "proxy"
                 end
 
-                return "Address: " .. host.ip .. " | Port: " .. port.number  .. " | Status: UP |" .. " Log4Shell: " .. tostring(log4shell) .. " (" .. version_name .. ")"
+                return "Address: " .. host.ip .. " | Port: " .. port.number  .. " | Status: UP |" .. " Log4Shell (basic): " .. tostring(log4shell) .. " (" .. version_name .. ")"
             end
         end
     end
