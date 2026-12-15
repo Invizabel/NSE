@@ -4,7 +4,7 @@
 * Minecraft Java Server Seeker
 
 ```
-nmap -p- -v --script=mc-server-seeker.nse 192.168.1.1/24 | grep Log4Shell > out.txt
+nmap -p 25565 --script=mc-server-seeker.nse 192.168.1.1/24 | grep Log4Shell > out.txt
 cat out.txt
 ```
 
@@ -12,8 +12,8 @@ cat out.txt
 * Web Application Seeker
 
 ```
-nmap -p- -v --script=web-seeker.nse 192.168.1.1/24 > out.txt
-cat out.txt | grep Status
+nmap -p- -v --script=web-seeker.nse 192.168.1.1/24 | grep Status > out.txt
+cat out.txt
 ```
 
 #### contacts-scraper:
