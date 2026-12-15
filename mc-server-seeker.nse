@@ -97,7 +97,7 @@ action = function(host, port)
             local status, result = json.parse(out)
             if status then
                 local version_name = result.version.name
-                local capture_float = string.match(version_name, "1.(%d?%d?%d)")
+                local capture_float = string.match(version_name, "%d?%d.(%d?%d?%d)")
                 local digit = tonumber(capture_float)
                 local log4shell = false
 
