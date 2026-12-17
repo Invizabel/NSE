@@ -10,10 +10,10 @@ author = "Invizabel"
 -- Var Int Encoder --
 local function varint(value)
     local out = {}
-    repeat
+    while (value & ~0x7F) ~= 0 do
         out[#out + 1] = string.char(value & 0x7F | 0x80)
 		value = value >> 7
-    until (value & ~0x7F) ~= 0
+    end
 	out[#out + 1] = string.char(value)
     return table.concat(out)
 end
