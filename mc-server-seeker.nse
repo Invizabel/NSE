@@ -63,7 +63,7 @@ action = function(host, port)
             return "Connect failed: " .. error
     end
     
-    local protocol = 777	
+    local protocol = 778	
 
     -- Handshake --
     local handshake_data = varint(0) .. varint(protocol) .. varstring(host.ip) .. string.pack(">H", port.number) .. varint(1)
